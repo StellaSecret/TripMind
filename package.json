@@ -12,7 +12,7 @@
     "test:all": "npm run test:unit && cd e2e && npm test"
   },
   "dependencies": {
-    "@capacitor/android": "^8.6.3",
+    "@capacitor/android": "^9.0.0",
     "@capacitor/core": "^8.6.3"
   },
   "devDependencies": {
