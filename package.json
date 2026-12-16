@@ -1,7 +1,7 @@
 {
   "name": "tripmind",
   "version": "1.0.0",
-  "description": "Assistant de d\u00e9placement intelligent pour la France \u2014 APIs publiques, z\u00e9ro token obligatoire",
+  "description": "Assistant de déplacement intelligent pour la France — APIs publiques, zéro token obligatoire",
   "scripts": {
     "constants": "node unit/scripts/generate-constants.mjs",
     "sync": "cap sync android",
@@ -11,12 +11,12 @@
     "test:unit:watch": "cd unit && npm run test:watch",
     "test:all": "npm run test:unit && cd e2e && npm test"
   },
-  "dependencies": {
-    "@capacitor/android": "^8.6.3",
-    "@capacitor/core": "^8.6.3"
-  },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.3"
+    "@capacitor/cli": "^9.2.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
 }
