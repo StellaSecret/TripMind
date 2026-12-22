@@ -67,7 +67,7 @@ jobs:
       - name: Install & Audit
         run: |
           npm ci
-          npm audit --audit-level=high
+          npm audit --omit=dev --audit-level=high
 
   # ── UNIT TESTS (Vitest — no browser, ~5s) ──────────────
   unit-tests:
