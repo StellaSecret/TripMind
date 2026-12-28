@@ -10,7 +10,7 @@
     "test:mutation": "stryker run"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.0.0",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.0.0",
     "@vitest/coverage-v8": "^5.1.2",
     "vite": "7.3.8",
