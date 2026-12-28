@@ -12,7 +12,7 @@
     "test:all": "npm run test:unit && cd e2e && npm test"
   },
   "devDependencies": {
-    "@capacitor/cli": "^9.2.0"
+    "@capacitor/cli": "^9.2.1"
   },
   "license": "MIT",
   "dependencies": {
